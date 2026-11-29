@@ -229,6 +229,7 @@ int rdft_init_plan(
   }
   *plan = memory_alloc(sizeof(rdft_plan_t));
   (*plan)->nitems = nitems;
+  (*plan)->dft_plan = NULL;
   (*plan)->twiddle_factors = NULL;
   (*plan)->swap_list_items = NULL;
   if (0 != dft_init_plan(nitems / 2, &(*plan)->dft_plan)) {
