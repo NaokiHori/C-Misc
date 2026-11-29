@@ -47,6 +47,6 @@ This algorithm relies on a complex DFT, which is `src/dft.c`.
 The source is a naive `O(N^2)` stub provided only to make this directory self-contained.
 Replace it with any implementation which satisfies the following:
 
-- it works in-place on split-complex arrays (reeas, imags, stride 1)
+- it works in-place on split-complex arrays (`reals`, `imags`, stride 1)
 - the forward transform is not scaled, while the backward is divided by the number of points of the complex DFT `N / 2`
 
