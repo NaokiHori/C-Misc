@@ -23,11 +23,9 @@ static int compare_eigen_pairs(
 ) {
   const eigen_pair_t * const eigen_pair_a = a;
   const eigen_pair_t * const eigen_pair_b = b;
-  if (eigen_pair_a->eigenvalue < eigen_pair_b->eigenvalue) {
-    return -1;
-  } else {
-    return 1;
-  }
+  const double eigenvalue_a = eigen_pair_a->eigenvalue;
+  const double eigenvalue_b = eigen_pair_b->eigenvalue;
+  return (eigenvalue_b < eigenvalue_a) - (eigenvalue_a < eigenvalue_b);
 }
 
 static int build_tridiagonal_matrix(
